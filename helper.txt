@@ -1,0 +1,23 @@
+
+considering sender and receiver in different machines would require firewalls 
+on both machines to allow traffic on that port and some other conflicts might occur based on the existing device settings.
+In order to simplify checking, we are considering sender and receiver in same device, 
+sending the files from one directory to the other.
+
+steps to run:
+
+1.Download the code files and the data files, save the code files in a directory and data files in some other directory.
+2.Change the ip address of the receiver to your device's current ip address in the main function of the sender.py file.
+	(inorder to know your current ip address run the command 'ipconfig' in your command prompt).
+3.Update the paths of the saved files in file_list of sender.py and update the large_file_path also.
+	(use double backward slashes in file paths)
+4.Make sure Python 3.8 is installed.
+5.All the libraries are installed by default, if not import all the libraries that are not installed by pip install commands
+  in your command prompt.
+6.Use any ide which supports python.
+7.First run the receiver file by the command,
+	python -u receiver.py (make sure you have entered the directory in which this file is saved)
+	(output would be "server listening on 0.0.0.0:12345")
+8.Open a new terminal and Run the sender.py file same as above
+	file transfer must start and the sent files are saved in the same directory as your code files.
+	
